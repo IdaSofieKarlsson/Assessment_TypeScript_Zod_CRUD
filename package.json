@@ -1,0 +1,21 @@
+{
+  "name": "assessment_typescript_zod_crud",
+  "version": "1.0.0",
+  "description": "This project manages inventory for a bakery specializing in Swedish pastries.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "node": "^24.9.0"
+  }
+}
